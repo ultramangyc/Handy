@@ -7,7 +7,7 @@
 
 # Handy
 
-[![Version 1.0.2 (9)](https://img.shields.io/badge/version-1.0.2%20%289%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
+[![Version 1.0.2 (11)](https://img.shields.io/badge/version-1.0.2%20%2811%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
 ![iOS and iPadOS 17+](https://img.shields.io/badge/iOS%20%7C%20iPadOS-17%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![Swift and SwiftUI](https://img.shields.io/badge/Swift-SwiftUI-f66932?style=plastic&logo=swift&logoColor=ff593a)
@@ -41,7 +41,7 @@ I’d just leaned back in my chair when my AI agent asked, “Should I continue?
 
 **Choose the feel.** Mix silver, classic black, space black, midnight and starlight finishes. Adjust key depth, haptics and backlighting. The sound options include Magic Keyboard, iOS and mechanical styles. Sound and backlighting are off by default. F4 opens Applications on the Mac. F5 and F6 adjust Handy’s key lighting.
 
-**Landscape Touch Bar.** Switch to Final Cut Pro to use editing shortcuts and swipe frame by frame without a workflow extension. There is no absolute project timeline. When paired with a remembered Mac, supported players can show the track title, playback status and a read-only progress bar. Touch Bar support is still in development and varies by app.
+**Landscape Touch Bar.** Switch to Final Cut Pro to use editing shortcuts and swipe frame by frame without a workflow extension. There is no absolute project timeline. On a remembered Mac, compatible players can show titles, artwork and progress. Play, pause, skip or drag to preview a time and release to seek. Some web players need video seeking enabled under Experimental and may briefly move the pointer on your Mac. Touch Bar support is still in development and varies by app.
 
 **Make the layout yours.** Drag the handles in layout settings to reorder the keyboard, shortcuts and trackpad. On the full keyboard, tap the globe to switch Mac input sources or hold Fn for F1–F12. The customizable top-right key toggles immersive mode by default.
 

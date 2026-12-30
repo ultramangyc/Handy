@@ -7,7 +7,7 @@
 
 # 顺手 · Handy
 
-[![Version 1.0.2 (9)](https://img.shields.io/badge/version-1.0.2%20%289%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
+[![Version 1.0.2 (11)](https://img.shields.io/badge/version-1.0.2%20%2811%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
 ![iOS and iPadOS 17+](https://img.shields.io/badge/iOS%20%7C%20iPadOS-17%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![Swift and SwiftUI](https://img.shields.io/badge/Swift-SwiftUI-f66932?style=plastic&logo=swift&logoColor=ff593a)
@@ -66,7 +66,7 @@
 
 ### 横过来，还有一条 Touch Bar
 
-横屏键盘藏着一个彩蛋。解锁后，可以把顶排功能键换成 Touch Bar，调音量、控制播放，或在 Final Cut Pro 里使用剪辑快捷键。切到 Final Cut Pro 就能使用剪辑键，左右滑动可相对逐帧移动。无需打开扩展，不提供精确的项目时间线。连上已记住的 Mac 后，还能查看支持的播放器提供的曲名、播放状态和只读进度。Touch Bar 仍在完善中，功能因应用而异。
+横屏键盘藏着一个彩蛋。解锁后，可以把顶排功能键换成 Touch Bar，调音量、控制播放，或在 Final Cut Pro 里使用剪辑快捷键。切到 Final Cut Pro 就能使用剪辑键，左右滑动可相对逐帧移动。无需打开扩展，不提供精确的项目时间线。与记住的 Mac 配对后，Touch Bar 会显示播放器提供的标题、封面与进度。可以播放、暂停、切换曲目，也可以拖动预览时间，松手跳转。部分网页需在「设置 → 实验性」开启「视频进度控制」，使用时 Mac 指针可能短暂移动。Touch Bar 仍在完善中，功能因应用而异。
 
 <p align="center"><img src="./visible-zh.jpg" width="780" alt="横屏 Touch Bar 与快捷栏"></p>
 

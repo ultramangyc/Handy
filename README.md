@@ -4,6 +4,8 @@
 
 让 iPhone 或 iPad 成为 Mac 的键盘和触控板。
 
+**顺手，始终免费。** 正式版所有功能免费，无广告，无付费墙。
+
 **A keyboard, trackpad and shortcut bar for your Mac, right on your iPhone or iPad.**
 
 [特色功能](#特色功能) · [手势速查](#手势速查) · [使用场景](#使用场景) · [如何连接](#如何连接) · [常见问题](#常见问题) · [顺手支持](#顺手支持) · [English](#english)
@@ -116,13 +118,24 @@
 使用键盘和触控板时看着 Mac 屏幕操作即可。顺手不提供远程桌面画面。
 
 **如何反馈？**  
-请在 [Issues](https://github.com/ultramangyc/Handy/issues) 描述设备型号、系统版本、使用的布局和复现步骤。这里的反馈公开可见，请勿上传配对二维码、验证码、网络地址或私人文件。
+无论是否赞助，都欢迎来提建议。请在 [Issues](https://github.com/ultramangyc/Handy/issues) 描述设备型号、系统版本、使用的布局和复现步骤。这里的反馈公开可见，请勿上传配对二维码、验证码、网络地址或私人文件。
 
 ## 顺手支持
 
 用着顺手，就顺手点颗 **Star** 吧。也欢迎把顺手分享给同样用 Mac 的朋友。
 
 有哪里还不够顺手？[告诉我你当时想做什么](https://github.com/ultramangyc/Handy/issues/new)，例如「坐在沙发上看视频时，想单手调音量」。真实的使用场景最能帮我改进顺手。
+
+如果想支持我继续打磨顺手，可以去 [爱发电 · 顺手 Handy](https://ifdian.net/a/shunshou)。赞助完全自愿，到期后也不影响正式版的任何功能。
+
+| 方案 | 每月 | 你可以做什么 |
+| --- | ---: | --- |
+| ☕ 顺手支持 | ¥6 | 顺手请我喝杯咖啡，支持独立开发。这一档不含内测资格。 |
+| ✨ 先人一手 | ¥12 | 在赞助有效期内提前试用新版本，加入内测交流群，参与功能讨论和投票，抢先看开发进度和设计预览。 |
+
+内测按开发进度分批开放，不保证每月都有新包。入群方式和测试安排会通过爱发电告知。iPhone 和 iPad 测试包需要自行签名安装，可能遇到兼容问题。
+
+**支持是心意，顺手是本意。**
 
 ## English
 
@@ -135,6 +148,8 @@ Two-finger scrolling has momentum. Swipe with three fingers to move between desk
 To pair, connect both devices to the same trusted local network, enable Accessibility for Handy Mac and scan its pairing code. Check that the numbers match before approving the connection. You can pause control or forget a device on the Mac.
 
 Handy is in testing. There is no public download yet. The current build targets iOS or iPadOS 17 and macOS 14 or later. Feedback in English or Chinese is welcome in [Issues](https://github.com/ultramangyc/Handy/issues). Please keep pairing codes and personal information private.
+
+All features in the public release will be free, with no ads or paywalls. [Support Handy on Afdian](https://ifdian.net/a/shunshou) if you’d like. ¥6/month supports development. ¥12/month also includes early access to test builds during your membership, the beta group, feature polls and design previews. Test builds have no fixed monthly schedule. iPhone and iPad testers need to sign and install the app themselves.
 
 ---
 

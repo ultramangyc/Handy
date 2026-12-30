@@ -7,7 +7,7 @@
 
 # 顺手 · Handy
 
-[![Version 1.0.1 (7)](https://img.shields.io/badge/version-1.0.1%20%287%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
+[![Version 1.0.1 (8)](https://img.shields.io/badge/version-1.0.1%20%288%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
 ![iOS and iPadOS 17+](https://img.shields.io/badge/iOS%20%7C%20iPadOS-17%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![Swift and SwiftUI](https://img.shields.io/badge/Swift-SwiftUI-f66932?style=plastic&logo=swift&logoColor=ff593a)
@@ -159,7 +159,7 @@
 
 从构建 6 升级时，手机需导入一次新版 IPA。Mac 可在「检查更新 → 选择更新位置」中选择新版 `.handymac` 包。
 
-从 1.0.1（7）起，手机在「设置 → 关于顺手 → 软件更新」检查 GitHub。点「立即更新」可查看下载进度和校验结果，再交给 LiveContainer 确认安装。也可选择「用 LiveContainer 更新」让宿主直接下载。Mac 在「检查更新」中选择「立即更新」，验证发布签名后等设备断开再安装。自动安装默认关闭。
+构建 7 升级到 8 时，下载进度可能停在 0% 后直接完成。构建 8 已修复进度显示。手机在「设置 → 关于顺手 → 软件更新」检查 GitHub。点「立即更新」可查看下载进度和校验结果，再交给 LiveContainer 确认安装。也可选择「用 LiveContainer 更新」让宿主直接下载。Mac 在「检查更新」中选择「立即更新」，验证发布签名后等设备断开再安装。自动安装默认关闭。
 
 **兼容哪些系统？**  
 当前版本的最低要求为 iOS / iPadOS 17 和 macOS 14。部分手势、媒体控制和触感取决于设备、系统及前台应用。

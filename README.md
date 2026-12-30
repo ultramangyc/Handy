@@ -7,7 +7,7 @@
 
 # 顺手 · Handy
 
-[![Version 1.0.1 (7)](https://img.shields.io/badge/version-1.0.1%20%287%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
+[![Version 1.0.1 (8)](https://img.shields.io/badge/version-1.0.1%20%288%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
 ![iOS and iPadOS 17+](https://img.shields.io/badge/iOS%20%7C%20iPadOS-17%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![Swift and SwiftUI](https://img.shields.io/badge/Swift-SwiftUI-f66932?style=plastic&logo=swift&logoColor=ff593a)
@@ -45,9 +45,9 @@ A keyboard, trackpad and shortcut bar for your Mac, right on your iPhone or iPad
 
 | 设备 · Device | 安装 · Installation |
 | --- | --- |
-| iPhone · iPad | [IPA](https://github.com/ultramangyc/Handy/releases/latest) · LiveContainer 或自行签名 / LiveContainer or self-signing |
-| Mac | [ZIP](https://github.com/ultramangyc/Handy/releases/latest) · 首次安装 / First install |
-| 顺手 Mac · Handy Mac | [.handymac](https://github.com/ultramangyc/Handy/releases/latest) · 现有用户更新 / In-app update package |
+| iPhone · iPad | [IPA](https://github.com/ultramangyc/Handy/releases/download/v1.0.1-8/Handy-1.0.1-8.ipa) · LiveContainer 或自行签名 / LiveContainer or self-signing |
+| Mac | [ZIP](https://github.com/ultramangyc/Handy/releases/download/v1.0.1-8/Handy-Mac-1.0.1-8.zip) · 首次安装 / First install |
+| 顺手 Mac · Handy Mac | [.handymac](https://github.com/ultramangyc/Handy/releases/download/v1.0.1-8/Handy-Mac-1.0.1-8.handymac) · 现有用户更新 / In-app update package |
 
 正式版全功能免费。爱发电仅供自愿单次支持，¥9.90 支持开发，¥19.90 持续参与后续内测。  
 All public features are free. One-time support is optional.

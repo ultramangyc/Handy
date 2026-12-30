@@ -7,7 +7,7 @@
 
 # Handy
 
-[![Version 1.0.1 (7)](https://img.shields.io/badge/version-1.0.1%20%287%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
+[![Version 1.0.1 (8)](https://img.shields.io/badge/version-1.0.1%20%288%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
 ![iOS and iPadOS 17+](https://img.shields.io/badge/iOS%20%7C%20iPadOS-17%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![Swift and SwiftUI](https://img.shields.io/badge/Swift-SwiftUI-f66932?style=plastic&logo=swift&logoColor=ff593a)
@@ -92,7 +92,7 @@ Control events travel over an encrypted local connection. Look at the Mac displa
 
 Moving from build 6? Import the new IPA once. On the Mac, open Check for Updates and select the signed `.handymac` file as the update location.
 
-Starting with build 7, go to Settings → About Handy → Software Update to check GitHub. Update Now shows download progress and verifies the IPA before opening the share sheet. You can also let LiveContainer download the file directly. Confirm installation in the host app. Handy Mac verifies the publisher’s signature and waits for connected devices to disconnect before installing. Automatic installation is off by default.
+When updating from build 7, the progress bar may stay at zero until the download finishes. Build 8 fixes this display issue. Go to Settings → About Handy → Software Update to check GitHub. Update Now shows download progress and verifies the IPA before opening the share sheet. You can also let LiveContainer download the file directly. Confirm installation in the host app. Handy Mac verifies the publisher’s signature and waits for connected devices to disconnect before installing. Automatic installation is off by default.
 
 ## Support
 

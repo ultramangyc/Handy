@@ -7,7 +7,7 @@
 
 # 顺手 · Handy
 
-[![Version 1.0.1 (8)](https://img.shields.io/badge/version-1.0.1%20%288%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
+[![Version 1.0.2 (9)](https://img.shields.io/badge/version-1.0.2%20%289%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
 ![iOS and iPadOS 17+](https://img.shields.io/badge/iOS%20%7C%20iPadOS-17%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![Swift and SwiftUI](https://img.shields.io/badge/Swift-SwiftUI-f66932?style=plastic&logo=swift&logoColor=ff593a)
@@ -56,6 +56,8 @@
 
 默认开启粘滞键。依次轻点 ⌘ 和 C，就能在 Mac 上复制。需要输入一整段中文时，点「打字」，用手机上熟悉的输入法写好再发送。
 
+完整键盘上，轻点地球键可切换 Mac 输入法，按住 Fn 可查看 F1–F12。右上角按键默认切换沉浸模式，也可以自定义。
+
 顺手提供 **18 套键盘布局**，可以根据 Mac 自动选择，也可以手动指定。只想看字母时，可以隐藏日语假名、韩文或注音等辅助字符。
 
 ### 让键盘和触控板各有自己的手感
@@ -64,7 +66,7 @@
 
 ### 横过来，还有一条 Touch Bar
 
-横屏键盘藏着一个彩蛋。解锁后，可以把顶排功能键换成 Touch Bar，调音量、控制播放，或在 Final Cut Pro 里使用剪辑快捷键。视频定位依赖播放器提供进度控件，剪辑时间线需要打开顺手扩展。
+横屏键盘藏着一个彩蛋。解锁后，可以把顶排功能键换成 Touch Bar，调音量、控制播放，或在 Final Cut Pro 里使用剪辑快捷键。切到 Final Cut Pro 就能使用剪辑键，左右滑动可相对逐帧移动。无需打开扩展，不提供精确的项目时间线。连上已记住的 Mac 后，还能查看支持的播放器提供的曲名、播放状态和只读进度。Touch Bar 仍在完善中，功能因应用而异。
 
 <p align="center"><img src="./visible-zh.jpg" width="780" alt="横屏 Touch Bar 与快捷栏"></p>
 
@@ -119,7 +121,7 @@
 
 ### 三种布局
 
-- **组合**　键盘、快捷栏和触控板放在同一屏。
+- **组合**　键盘、快捷栏和触控板放在同一屏。按住布局设置里的拖动手柄就能调整顺序。
 - **大触控板**　留出更大的手势区域，需要输入文字时点「打字」。
 - **大键盘**　单排或双排快捷栏可自定义。iPad 还可以选择带数字区的全尺寸键盘。
 
@@ -153,13 +155,13 @@
 ## 常见问题
 
 **在哪里下载？**  
-在 [GitHub Releases](https://github.com/ultramangyc/Handy/releases/latest) 下载。iPhone 与 iPad 共用 IPA，可导入 LiveContainer 或自行签名安装。Mac 首次安装请选择 ZIP，解压后放进「应用程序」。Mac 端使用本地临时签名，未经 Apple 公证。
+在 [GitHub Releases](https://github.com/ultramangyc/Handy/releases/latest) 下载。iPhone 与 iPad 共用 IPA，可导入 LiveContainer 或自行签名安装。Mac 首次安装请选择 ZIP，解压后放进「应用程序」。Mac 端使用固定的本地自签证书，未经 Apple 公证。
 
 **怎样更新？**
 
-从构建 6 升级时，手机需导入一次新版 IPA。Mac 可在「检查更新 → 选择更新位置」中选择新版 `.handymac` 包。
+**Mac**　在「检查更新」中点「立即更新」。顺手会从 GitHub 下载并验证更新包，等已连接的设备断开后再安装。自动安装默认关闭。首次升级到 1.0.2 时，系统可能要求重新确认辅助功能或钥匙串访问。
 
-构建 7 升级到 8 时，下载进度可能停在 0% 后直接完成。构建 8 已修复进度显示。手机在「设置 → 关于顺手 → 软件更新」检查 GitHub。点「立即更新」可查看下载进度和校验结果，再交给 LiveContainer 确认安装。也可选择「用 LiveContainer 更新」让宿主直接下载。Mac 在「检查更新」中选择「立即更新」，验证发布签名后等设备断开再安装。自动安装默认关闭。
+**iPhone 和 iPad**　在「设置 → 关于顺手 → 软件更新」检查更新，也可将 GitHub 的 IPA 链接直接导入 LiveContainer，在宿主内确认安装。
 
 **兼容哪些系统？**  
 当前版本的最低要求为 iOS / iPadOS 17 和 macOS 14。部分手势、媒体控制和触感取决于设备、系统及前台应用。

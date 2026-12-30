@@ -7,7 +7,7 @@
 
 # Handy
 
-[![Version 1.0.1 (8)](https://img.shields.io/badge/version-1.0.1%20%288%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
+[![Version 1.0.2 (9)](https://img.shields.io/badge/version-1.0.2%20%289%29-007aff?style=plastic)](https://github.com/ultramangyc/Handy/releases/latest)
 ![iOS and iPadOS 17+](https://img.shields.io/badge/iOS%20%7C%20iPadOS-17%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-161617?style=plastic&logo=apple&logoColor=white)
 ![Swift and SwiftUI](https://img.shields.io/badge/Swift-SwiftUI-f66932?style=plastic&logo=swift&logoColor=ff593a)
@@ -41,7 +41,9 @@ I’d just leaned back in my chair when my AI agent asked, “Should I continue?
 
 **Choose the feel.** Mix silver, classic black, space black, midnight and starlight finishes. Adjust key depth, haptics and backlighting. The sound options include Magic Keyboard, iOS and mechanical styles. Sound and backlighting are off by default. F4 opens Applications on the Mac. F5 and F6 adjust Handy’s key lighting.
 
-**Landscape Touch Bar.** An optional hidden feature replaces the function row with media and editing controls. Experimental seeking depends on the player. Final Cut Pro timeline control requires the workflow extension. Neither is guaranteed to work in every project or player.
+**Landscape Touch Bar.** Switch to Final Cut Pro to use editing shortcuts and swipe frame by frame without a workflow extension. There is no absolute project timeline. When paired with a remembered Mac, supported players can show the track title, playback status and a read-only progress bar. Touch Bar support is still in development and varies by app.
+
+**Make the layout yours.** Drag the handles in layout settings to reorder the keyboard, shortcuts and trackpad. On the full keyboard, tap the globe to switch Mac input sources or hold Fn for F1–F12. The customizable top-right key toggles immersive mode by default.
 
 ## Keyboards and languages
 
@@ -82,7 +84,7 @@ The interface follows the system by default. You can select a language in Settin
 
 ## Setup
 
-1. Get both apps from [GitHub Releases](https://github.com/ultramangyc/Handy/releases/latest). Use the IPA with LiveContainer or your own signing setup on iOS or iPadOS 17 or later. For macOS 14 or later, download the ZIP and move the app to Applications. The Mac build is ad hoc signed and has not been notarized by Apple.
+1. Get both apps from [GitHub Releases](https://github.com/ultramangyc/Handy/releases/latest). Use the IPA with LiveContainer or your own signing setup on iOS or iPadOS 17 or later. For macOS 14 or later, download the ZIP and move the app to Applications. The Mac build uses a dedicated self-signed certificate and has not been notarized by Apple.
 2. Connect both devices to a trusted local network. Grant Accessibility to Handy Mac and start pairing. Allow camera and local network access on your phone or tablet.
 3. Scan the QR code in Handy and compare the numbers before approving the connection on your Mac. Choose to remember the device for automatic reconnection or allow one session.
 
@@ -90,9 +92,9 @@ Control events travel over an encrypted local connection. Look at the Mac displa
 
 ### Updates
 
-Moving from build 6? Import the new IPA once. On the Mac, open Check for Updates and select the signed `.handymac` file as the update location.
+**Mac** — Choose Check for Updates, then Update Now. Handy downloads the update from GitHub, verifies the publisher’s signature and waits for devices to disconnect before installing. Automatic installation is off by default. When upgrading to 1.0.2, macOS may ask you to confirm Accessibility or Keychain access again.
 
-When updating from build 7, the progress bar may stay at zero until the download finishes. Build 8 fixes this display issue. Go to Settings → About Handy → Software Update to check GitHub. Update Now shows download progress and verifies the IPA before opening the share sheet. You can also let LiveContainer download the file directly. Confirm installation in the host app. Handy Mac verifies the publisher’s signature and waits for connected devices to disconnect before installing. Automatic installation is off by default.
+**iPhone and iPad** — Check Settings → About Handy → Software Update or import the GitHub IPA link into LiveContainer. Confirm installation in the host app.
 
 ## Support
 

@@ -6,7 +6,7 @@
 
 **A keyboard, trackpad and shortcut bar for your Mac, right on your iPhone or iPad.**
 
-[使用场景](#使用场景) · [如何连接](#如何连接) · [常见问题](#常见问题) · [顺手支持](#顺手支持) · [English](#english)
+[特色功能](#特色功能) · [手势速查](#手势速查) · [使用场景](#使用场景) · [如何连接](#如何连接) · [常见问题](#常见问题) · [顺手支持](#顺手支持) · [English](#english)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./midnight.png">
@@ -16,6 +16,44 @@
 *组合模式界面预览 · 浅色与深色页面分别展示银白和经典黑*
 
 </div>
+
+## 特色功能
+
+### 快捷栏跟着 Mac 上的 App 切换
+
+在 Final Cut Pro 里，把「切割工具」「撤销」放在拇指下。切到浏览器，同一排位置可以换成「后退」「新建标签页」。想让这一排暂时留在原地，长按设备名就能锁定。
+
+除了组合键，还能把 Mac 上允许启动的 App 连同图标放进快捷栏。点一下就打开，已经运行的 App 会切到前台。
+
+### 一只手，也能按组合键
+
+默认开启粘滞键。依次轻点 ⌘ 和 C，就能在 Mac 上复制。需要输入一整段中文时，点「打字」，用手机上熟悉的输入法写好再发送。
+
+顺手提供 **18 套键盘布局**，可以根据 Mac 自动选择，也可以手动指定。只想看字母时，可以隐藏日语假名、韩文或注音等辅助字符。
+
+### 让键盘和触控板各有自己的手感
+
+银白色、经典黑、深空黑、午夜色和星光色可以自由搭配。把键帽调平，或加深边缘的阴影，再给键盘和快捷栏开一点背光。键盘音和触控板音默认关闭。
+
+### 横过来，还有一条 Touch Bar
+
+横屏键盘藏着一个彩蛋。解锁后，可以把顶排功能键换成 Touch Bar，调音量、控制播放，或在 Final Cut Pro 里使用剪辑快捷键。视频定位依赖播放器提供进度控件，剪辑时间线需要打开顺手扩展。
+
+### 换一台 Mac，接着用
+
+首次配对时选「允许并记住」，下次在同一局域网内就能自动重连。工作用的 Mac 和家里的 Mac 可以各自保存配置。临时借用设备时，选「仅允许一次」即可。
+
+## 手势速查
+
+| 在触控板上 | Mac 上的操作 |
+| --- | --- |
+| 单指滑动、轻点 | 移动指针、单击 |
+| 长按后滑动 | 拖动文件或窗口 |
+| 双指轻点 | 右键单击 |
+| 双指滑动 | 滚动页面，抬手后惯性滚动 |
+| 双指捏合或张开 | 在支持缩放的应用里缩放内容 |
+| 三指左右滑动 | 切换桌面 |
+| 三指上滑、下滑 | 打开调度中心、查看当前应用的窗口 |
 
 ## 使用场景
 
@@ -32,6 +70,15 @@
 - **大键盘**　单排或双排快捷栏可自定义。iPad 还可以选择带数字区的全尺寸键盘。
 
 键盘和触控板能独立配色。可以调节键帽立体感、背光和触觉反馈，也可以按不同的 Mac 保存配置。
+
+<details>
+<summary>查看另一种配色</summary>
+
+| 银白色 | 经典黑 |
+| :---: | :---: |
+| ![银白色组合模式](./silver.png) | ![经典黑组合模式](./midnight.png) |
+
+</details>
 
 ## 如何连接
 
@@ -66,6 +113,8 @@
 ## English
 
 Handy turns your iPhone or iPad into a wireless input device for a nearby Mac. Choose a full trackpad, a larger keyboard, or a combined layout. Pin apps and shortcuts to the shortcut bar, or let the bar switch with the active Mac app.
+
+Two-finger scrolling has momentum. Swipe with three fingers to move between desktops or open Mission Control. Choose from 18 keyboard layouts, mix five finishes, and set up a different shortcut bar for each Mac app. An optional landscape Touch Bar puts media and editing controls above the keys.
 
 To pair, connect both devices to the same trusted local network, enable Accessibility for Handy Mac and scan its pairing code. Check that the numbers match before approving the connection. You can pause control or forget a device on the Mac.
 

@@ -2,11 +2,25 @@
 
 # 顺手 · Handy
 
-用 iPhone 或 iPad 控制 Mac。轻扫移动指针，双指滚动，轻点快捷键，随时切换到键盘。
+让 iPhone 或 iPad 成为 Mac 的键盘和触控板。
 
 **A keyboard, trackpad and shortcut bar for your Mac, right on your iPhone or iPad.**
 
 [特色功能](#特色功能) · [手势速查](#手势速查) · [使用场景](#使用场景) · [如何连接](#如何连接) · [常见问题](#常见问题) · [顺手支持](#顺手支持) · [English](#english)
+
+</div>
+
+现在我常和 AI Agent 一起工作。人刚往椅背上一靠，屏幕上就弹出一句「要继续吗？」
+
+就为了点一下「确认」，或是补一句「这里再改改」，我还得坐直了，伸手去够鼠标和键盘。
+
+手机明明就在手里，为什么不用它？
+
+于是，我做了顺手 Handy，把 Mac 的键盘和触控板放到了 iPhone 和 iPad 上。
+
+<div align="center">
+
+**顺手的事，用顺手。**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./midnight.png">
@@ -106,11 +120,13 @@
 
 ## 顺手支持
 
-如果觉得顺手，欢迎顺手点一颗 **Star**，也可以把这个页面分享给同样用 Mac 的朋友。
+用着顺手，就顺手点颗 **Star** 吧。也欢迎把顺手分享给同样用 Mac 的朋友。
 
 有哪里还不够顺手？[告诉我你当时想做什么](https://github.com/ultramangyc/Handy/issues/new)，例如「坐在沙发上看视频时，想单手调音量」。真实的使用场景最能帮我改进顺手。
 
 ## English
+
+I’d just leaned back in my chair when my AI agent asked, “Should I continue?” Reaching for the mouse to click once felt silly with a phone already in my hand. That’s how Handy started.
 
 Handy turns your iPhone or iPad into a wireless input device for a nearby Mac. Choose a full trackpad, a larger keyboard, or a combined layout. Pin apps and shortcuts to the shortcut bar, or let the bar switch with the active Mac app.
 
